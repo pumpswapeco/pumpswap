@@ -372,6 +372,7 @@ function PoolDetail({ pool, onClose }: { pool: PoolRow; onClose: () => void }) {
   const { selectPool } = usePoolOptional() ?? {}
   const [copied, setCopied] = useState(false)
   const [urlCopied, setUrlCopied] = useState(false)
+  const [embedCopied, setEmbedCopied] = useState(false)
   const stakingUrl = stakingUrlForPool(pool.address)
 
   /** Select this pool as the app-wide active pool, then open its admin view. */
@@ -380,6 +381,19 @@ function PoolDetail({ pool, onClose }: { pool: PoolRow; onClose: () => void }) {
     void router.push("/admin")
   }
   const absoluteStakingUrl = typeof window !== "undefined" ? `${window.location.origin}${stakingUrl}` : stakingUrl
+  const embedUrl = typeof window !== "undefined"
+  ? `${window.location.origin}/embed/staking/${pool.address}`
+  : `/embed/staking/${pool.address}`
+
+const iframeCode = `<iframe
+  src="${embedUrl}"
+  width="100%"
+  height="750"
+  style="border:0; border-radius:12px;"
+  allow="clipboard-write"
+  loading="lazy"
+></iframe>`
+
   const stats = [
     { label: "Total Staked", value: totalStakedLabel(pool), icon: Coins },
     { label: "Reward Rate", value: emissionLabel(pool), icon: Percent },
@@ -390,7 +404,7 @@ function PoolDetail({ pool, onClose }: { pool: PoolRow; onClose: () => void }) {
   return (
     <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true">
       <div className="absolute inset-0 bg-background/70 backdrop-blur-sm" onClick={onClose} aria-hidden />
-      <div className="relative flex h-full w-full max-w-md flex-col border-l border-border bg-card p-6 shadow-2xl">
+    <div className="relative flex h-full w-full max-w-md flex-col overflow-y-auto overscroll-contain border-l border-border bg-card p-6 shadow-2xl">
         <div className="flex items-start justify-between">
           <div>
             <div className="flex items-center gap-2">
@@ -504,6 +518,43 @@ function PoolDetail({ pool, onClose }: { pool: PoolRow; onClose: () => void }) {
             </Button>
           </Link>
         </div>
+
+{/* Embeddable staking widget */}
+<div className="mt-4 rounded-lg border border-primary/30 bg-primary/5 p-3">
+  <div className="flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-primary">
+    <Link2 className="size-3.5" aria-hidden />
+    Embed Widget
+  </div>
+
+  <p className="mt-2 text-xs text-muted-foreground">
+    Add this staking pool to your own website using an iframe.
+  </p>
+
+  <pre className="mt-3 overflow-x-auto rounded-md bg-background p-3 text-xs">
+    <code>{iframeCode}</code>
+  </pre>
+
+  <Button
+    size="sm"
+    className="mt-3 w-full gap-1.5"
+    onClick={async () => {
+      try {
+        await navigator.clipboard.writeText(iframeCode)
+        setEmbedCopied(true)
+        setTimeout(() => setEmbedCopied(false), 2000)
+      } catch {
+        setEmbedCopied(false)
+      }
+    }}
+  >
+    {embedCopied ? (
+      <Check className="size-3.5" />
+    ) : (
+      <Copy className="size-3.5" />
+    )}
+    {embedCopied ? "Embed Code Copied!" : "Copy Embed Code"}
+  </Button>
+</div>
 
         <div className="mt-auto flex flex-col gap-2 pt-6">
           <Button onClick={handleManage} className="gap-1.5">
