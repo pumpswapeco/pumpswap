@@ -19,16 +19,18 @@ Samuel leads Pumpswap's vision, strategy, product direction, and ecosystem growt
  
 
  
-## Gate Albert — Chief Technology Officer
+## Abiodun Oyedeji — Chief Technology Officer
 
  <img src="assets/team/gate-albert.png" width="150" style="border-radius: 50%" alt="Gate Albert" />
 
-Gate Albert
+Abiodun Oyedeji
  
-Gate is a Solana developer with five years of freelance development experience. He leads Pumpswap's staking platform engineering and smart contract development.
+Abiodun  is a Solana developer with five years of freelance development experience. He leads Pumpswap's staking platform engineering and smart contract development.
  
  
 - **Role:** CTO
+  
+- [Github](https://github.com/Abiodunoye)
  
 - [X](https://x.com/official_layer)
  
