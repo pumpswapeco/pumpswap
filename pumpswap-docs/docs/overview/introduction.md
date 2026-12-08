@@ -29,7 +29,7 @@ A non-custodial, no-code staking platform that enables any Solana project founde
 
 **Problem Solved:** 500+ new Solana tokens launch monthly. 90% cannot afford to build secure staking infrastructure. Pumpswap solves this in minutes.
 
-**Status:** Live on Devnet | Entering Independent Audit | Mainnet Q4 2026
+**Status:** Live on Devnet | Entering Independent Audit | Mainnet Q4 2026-Q1 2027
 
 
 ### 2. Hybrid Exchange - COMING Q2 2027

@@ -91,10 +91,10 @@ Pumpswap will be the go-to venue for blockchain projects:
 ## Target Timeline
 
 Phase	Timeline	Milestone
-Phase 1	Q4 2026	Staking platform mainnet + PLH TGE
+Phase 1	Q4 26-Q1 27	Staking platform mainnet + PLH TGE
 Phase 2	Q1-Q2 2027	Exchange architecture finalization & private beta
-Phase 3	Q2 2027	Security audit for exchange contracts + MPC implementation
-Phase 4	Q2 2027	Hybrid Exchange Public Beta Launch
+Phase 3	Q2 2027	    Security audit for exchange contracts + MPC implementation
+Phase 4	Q2 2027	    Hybrid Exchange Public Beta Launch
 Phase 5	Q3 2027+	Full CEX features, derivatives, and global expansion
 This timeline is a development target and may be adjusted based on security audit outcomes and technical milestones.
 

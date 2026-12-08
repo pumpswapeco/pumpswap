@@ -44,7 +44,7 @@ Following staking platform mainnet, we finalize exchange architecture:
 
 ## Phase 3: Core Exchange Development
 
-**Status: Planned - Q1-Q2 2027**
+**Status: Planned - Q2 2027**
 
 Core development phase - building the exchange:
 
@@ -75,7 +75,7 @@ Before any public launch - non-negotiable security gates:
 ## Target Timeline
 
 Phase	Timeline	   Key Milestone	                     Status
-Phase 1	Q4 2026 	Staking Mainnet + PLH TGE	            In Progress
+Phase 1	Q4 26-Q1 27 Staking Mainnet + PLH TGE	            In Progress
 Phase 2	Q1 2027	    Exchange Architecture + Whitepaper v2	Upcoming
 Phase 3	Q1-Q2 2027	Core Development + Private Beta (500 users)	Planned
 Phase 4	Q2 2027	    Security Audits + Public Beta Launch	Target
