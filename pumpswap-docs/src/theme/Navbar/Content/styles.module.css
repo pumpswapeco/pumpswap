@@ -1,0 +1,58 @@
+/*
+ * Pumpswap customization: swizzled Navbar/Content styles.
+ * Keeps the theme's color-mode toggle rules and adds the Search button.
+ */
+
+/* Hide color mode toggle in small viewports */
+@media (max-width: 996px) {
+  .colorModeToggle {
+    display: none;
+  }
+}
+
+/* Restore some Infima style that broke with CSS Cascade Layers */
+:global(.navbar__items--right) > :last-child {
+  padding-right: 0;
+}
+
+/* Search button in the navbar */
+.searchButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 0 0.75rem;
+  border: none;
+  background: transparent;
+  color: var(--ifm-navbar-link-color, var(--ifm-font-color-base));
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.searchButton:hover {
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-color-primary);
+}
+
+.searchButton:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.searchButton svg {
+  display: block;
+}
+
+.searchButtonLabel {
+  display: none;
+}
+
+@media (min-width: 997px) {
+  .searchButtonLabel {
+    display: inline-block;
+  }
+}
+

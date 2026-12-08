@@ -63,9 +63,9 @@ export function PlhAllocationChart() {
     >
       <div className="tokenomics-chart__heading">
         <div>
-          <span className="tokenomics-eyebrow">PROPOSED TOKENOMICS</span>
+          <span className="tokenomics-eyebrow">TOKENOMICS</span>
           <h3 id="plh-allocation-title">PLH token allocation</h3>
-          <p>Proposed distribution of the 5 billion PLH supply.</p>
+          <p>Distribution of the 5 billion PLH supply.</p>
         </div>
 
         <span className="tokenomics-total">5B PLH</span>
@@ -150,9 +150,7 @@ export function PlhAllocationChart() {
       </div>
 
       <p className="tokenomics-disclaimer">
-        Proposed allocation only. This chart does not confirm token
-        deployment, wallet balances, vesting, or on-chain locks.
-      </p>
+          </p>
     </section>
   );
 }
@@ -166,7 +164,7 @@ export function PlhCirculationChart() {
       <div className="tokenomics-chart__heading">
         <div>
           <span className="tokenomics-eyebrow">
-            PROPOSED LAUNCH TARGET
+           LAUNCH TARGET
           </span>
 
           <h3 id="plh-circulation-title">Initial supply breakdown</h3>
@@ -218,9 +216,7 @@ export function PlhCirculationChart() {
       </div>
 
       <p className="tokenomics-disclaimer">
-        The remaining supply is not necessarily all locked. Actual
-        circulating supply and enforceable restrictions must be verified
-        at launch.
+        
       </p>
     </section>
   );
@@ -237,7 +233,7 @@ export function PlhCommunityRewardsChart() {
       <div className="tokenomics-chart__heading">
         <div>
           <span className="tokenomics-eyebrow">
-            PROPOSED REWARDS MODEL
+            REWARDS MODEL
           </span>
 
           <h3 id="plh-community-rewards-title">
@@ -245,7 +241,7 @@ export function PlhCommunityRewardsChart() {
           </h3>
 
           <p>
-            Illustrative breakdown of the proposed 750 million PLH
+            Illustrative breakdown of the 750 million PLH
             allocation.
           </p>
         </div>
@@ -329,9 +325,7 @@ export function PlhCommunityRewardsChart() {
       </div>
 
       <p className="tokenomics-disclaimer">
-        Illustrative proposal only. These rewards have not been confirmed
-        as funded or active. Actual allocations and release schedules may
-        change.
+        
       </p>
     </section>
   );
@@ -375,7 +369,7 @@ export function PlhTokenOverviewCards() {
           </span>
 
           <span className="tokenomics-stat-card__percentage">
-            {stat.percentage} of proposed supply
+            {stat.percentage} of supply
           </span>
         </article>
       ))}

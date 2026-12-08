@@ -50,7 +50,7 @@ export function getConfig(): ServerConfig {
   );
   const allowOrigins = (process.env.ALLOW_ORIGINS || "*")
     .split(",")
-    .map((origin) => origin.trim())
+    .map((origin) => origin.trim().replace(/\/$/, ""))
     .filter((origin) => origin.length > 0);
 
   return {

@@ -74,6 +74,38 @@ The following uses are proposed for future ecosystem services.
 
 PLH is a next-generation liquidity and rewards layer designed to provide robust liquidity solutions for the entire Pumpswap ecosystem. By leveraging advanced staking technology, PLH connects projects, stakers, and liquidity seamlessly, ensuring deep liquidity pools and reducing trading slippage.
 
+## Token Supply & Lock Transparency
+
+**Total Supply: ∼4.68 Billion $PUMPSWAP**
+
+We believe in verifiable locks, not promises. The majority of the supply is locked in audited, on-chain lockers and is not in circulation.
+Allocation Amount Where
+**Locked in Streamflow** **2.729 Billion** Team / Vesting Lock
+**Locked in Jupiter Lock** **1.95 Billion** Liquidity Lock
+**Circulating Supply** **2.7 Million** Open Market
+**Total Locked** **4.679 Billion (99.94%)**
+
+**Only 2.7 Million tokens (0.06%) are currently circulating.**
+
+**99.94% of total supply is locked.**
+
+**What this means for holders:**
+
+**1. Streamflow Lock - 2.729B**
+Locked via Streamflow Finance for long-term vesting. This prevents team dumps and ensures long-term alignment. Unlocks are time-based and publicly verifiable on-chain.
+
+**2. Jupiter Lock - 1.95B**
+Locked via Jupiter Lock for liquidity. This supply cannot be removed or sold, protecting the liquidity pool and price stability.
+
+**3. Circulating Supply - 2.7M**
+This is the only supply currently available for trading. Low circulating supply with high locked supply = high scarcity, with sell pressure structurally removed.
+
+**Verify:**
+
+https://app.streamflow.finance/token-lock?search=2Swx96wtZw9tWAqCLvPCnht3jmJ1SUQwy9FBbeHGuZvn
+
+https://lock.jup.ag/escrow/7b8mFSg17bCgTUo6da2MLA8d19dxfLCRv8CpKLBj3kKf
+
 
 
 ### Token parameters

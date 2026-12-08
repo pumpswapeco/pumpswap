@@ -57,11 +57,6 @@ const config: Config = {
           label: 'Documentation',
         },
         {
-          to: '/blog',
-          label: 'Updates',
-          position: 'left',
-        },
-        {
           href: 'https://pumpswap.biz/',
           label: 'Official Website',
           position: 'right',

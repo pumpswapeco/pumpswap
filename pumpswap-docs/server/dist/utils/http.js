@@ -37,7 +37,7 @@ async function fetchJson(url, body) {
             const text = await resp.text();
             throw new Error(`HTTP ${resp.status}: ${text}`);
         }
-        return await resp.json();
+        return (await resp.json());
     }
     finally {
         clearTimeout(timeout);
@@ -60,7 +60,11 @@ async function fetchStream(url, body) {
             const text = await resp.text();
             throw new Error(`HTTP ${resp.status}: ${text}`);
         }
-        return resp.body;
+        const responseBody = resp.body;
+        if (responseBody === null) {
+            throw new Error(`HTTP ${resp.status}: response body stream is null`);
+        }
+        return responseBody;
     }
     finally {
         clearTimeout(timeout);

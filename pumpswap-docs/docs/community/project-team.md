@@ -45,17 +45,25 @@ This is the same model used by Jupiter, Raydium, and Drift in their early stages
 
 Public-Facing Leadership
 
-Sam A - Co-Founder & CEO
-Serial entrepreneur with 7+ years in crypto ecosystem development. Previously scaled Web3 communities to 100k+ users. Responsible for Pumpswap vision, partnerships, and ecosystem growth.
+- **Samuel Abiodun Ogunnija**
+CEO & Founder
 
-Malik Samad - Project Lead & Head of Product
-Product leader with background in fintech and DeFi tooling. Oversees staking platform architecture, developer experience, and roadmap execution. Lead contributor to Pumpswap GitHub.
+Samuel leads the vision, product strategy, business development, and overall direction of Pumpswap.
 
-Gate Albert - Blockchain Architect & Lead Solana Developer
-Solana specialist with 5+ years building SPL programs. Expert in Anchor framework, Token-2022 extensions, and staking mechanics. Author of Pumpswap's audited staking contracts.
+His focus is building the Pumpswap ecosystem, developing partnerships, and making blockchain infrastructure more accessible to project founders and their communities.
 
-Core Engineering & Security
-4 additional senior Solana and full-stack engineers contributing under confidentiality agreements. GitHub commit history and audit verification will demonstrate technical capability.
+Connect:
+https://x.com/pumpsam1
+
+- **Abiodun Oyedeji**
+Chief Technology Officer (CTO)
+
+Abiodun leads the technical direction and engineering coordination of Pumpswap.
+
+His responsibilities include technical architecture, engineering planning, development oversight, and the continued development of Pumpswap's Solana infrastructure.
+
+Connect:
+https://x.com/official_layer
 
 Transparency Commitments for Investors
 
@@ -74,6 +82,7 @@ Community members and developers can follow project updates, review public code,
 - [GitHub repository](https://github.com/pumpswapeco/pumpswap)
 - [LiquidPump website](https://liquidpump.app)
 - [LiquidPump website](https://liquidpump.app)
+- [Medium](https://pumpswap.medium.com)
 
 ## Transparency Principles
 
@@ -81,7 +90,6 @@ Pumpswap clearly distinguishes product status to avoid hype:
 
 - **Live:** Functionality confirmed operational on-chain (e.g., LP on Raydium)
 - **Devnet Tested:** Functionality tested on Solana Devnet, pending audit (e.g., Staking Platform)
-- **Audited:** Functionality independently verified by third-party audit
 - **Planned:** Future functionality in development (e.g., Hybrid Exchange Q2 2027)
 
 Roadmap dates and product plans may evolve based on audit outcomes and security requirements. All material changes will be announced via official channels.

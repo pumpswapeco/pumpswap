@@ -1,0 +1,441 @@
+/*
+ * GitBook-inspired search modal styles.
+ * Uses Docusaurus Infima theme variables for dark/light compatibility.
+ */
+
+.searchBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 1.5rem;
+  animation: searchFadeIn 0.12s ease-out;
+}
+
+@keyframes searchFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.searchModal {
+  position: relative;
+  width: min(92vw, 760px);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+  animation: searchSlideIn 0.14s ease-out;
+}
+
+@keyframes searchSlideIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.searchHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-color);
+}
+
+.searchHeader h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ifm-heading-color);
+}
+
+.searchClose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-600);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.searchClose:hover {
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+}
+
+.searchTabs {
+  display: flex;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-color);
+}
+
+.searchTab {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: transparent;
+  color: var(--ifm-color-emphasis-600);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.searchTab:hover { color: var(--ifm-color-primary); }
+
+.searchTab.active {
+  color: var(--ifm-color-primary);
+  border-bottom-color: var(--ifm-color-primary);
+}
+
+.searchBody {
+  flex: 1;
+  overflow: auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.searchInputWrapper {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--ifm-background-color);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  margin-bottom: -0.75rem;
+  padding-top: 0.25rem;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.searchInput:focus {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 3px rgba(46, 133, 85, 0.12);
+}
+
+.searchInput::placeholder {
+  color: var(--ifm-color-emphasis-500);
+}
+
+/* ---------- Docs search results ---------- */
+.searchResult {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 10px;
+  background: var(--ifm-background-surface-color);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.searchResult:hover {
+  border-color: var(--ifm-color-primary);
+  background: rgba(46, 133, 85, 0.04);
+}
+
+.searchResultTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ifm-heading-color);
+}
+
+.searchResultPath {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+}
+
+.searchResultSnippet {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.searchHighlight {
+  color: var(--ifm-color-primary);
+  font-weight: 700;
+}
+
+/* ---------- Empty / no results ---------- */
+.searchEmpty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  padding: 2rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.searchEmpty p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+}
+
+.searchEmpty em {
+  color: var(--ifm-color-primary);
+  font-style: italic;
+}
+
+/* ---------- AI chat tab ---------- */
+.aiMessages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  min-height: 220px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.aiBubble {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  align-items: flex-start;
+  max-width: 90%;
+}
+
+.aiBubbleUser {
+  align-self: flex-end;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.aiBubbleAssistant {
+  align-self: flex-start;
+}
+
+.aiRoleLabel {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.aiBubbleUser .aiRoleLabel {
+  color: var(--ifm-color-emphasis-500);
+  align-self: flex-end;
+}
+
+.aiBubbleAssistant .aiRoleLabel {
+  color: var(--ifm-color-primary);
+  align-self: flex-start;
+}
+
+.aiBubbleText {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  max-width: 100%;
+}
+
+.aiBubbleUser .aiBubbleText {
+  background: var(--ifm-color-primary);
+  color: #ffffff;
+}
+
+.aiBubbleAssistant .aiBubbleText {
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.aiEmpty {
+  color: var(--ifm-color-emphasis-600);
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+.aiEmpty em {
+  color: var(--ifm-color-primary);
+  font-style: italic;
+}
+
+.aiCitations {
+  margin-top: 0.5rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.02);
+  font-size: 0.82rem;
+}
+
+.aiCitations summary {
+  padding: 0.45rem 0.75rem;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  list-style: none;
+}
+
+.aiCitations summary::-webkit-details-marker {
+  display: none;
+}
+
+.aiCitations ul {
+  margin: 0;
+  padding: 0.5rem 0.9rem 0.7rem;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.aiCitations li {
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-100);
+}
+
+.aiCitations li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.aiCitationLink {
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.aiCitationLink:hover {
+  text-decoration: underline;
+}
+
+.aiCitationSnippet {
+  margin: 0.2rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.aiError {
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  background: rgba(234, 67, 53, 0.08);
+  color: var(--ifm-color-danger, #ea4335);
+  font-size: 0.82rem;
+  text-align: left;
+}
+
+.aiForm {
+  display: flex;
+  gap: 0.6rem;
+  padding: 1rem 1.25rem 1.25rem;
+  background: var(--ifm-card-background-color);
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.aiInput {
+  flex: 1;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.aiInput:focus {
+  border-color: var(--ifm-color-primary);
+}
+
+.aiButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.1rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--ifm-color-primary);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.aiButton:hover:not(:disabled) {
+  background: var(--ifm-color-primary-dark);
+}
+
+.aiButton:disabled {
+  background: var(--ifm-color-emphasis-300);
+  color: rgba(255, 255, 255, 0.55);
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .searchModal {
+    width: 100vw;
+    height: 100vh;
+    max-height: 100vh;
+    border-radius: 0;
+    margin: 0;
+  }
+  .searchBackdrop {
+    align-items: center;
+    justify-content: center;
+    padding-top: 0;
+  }
+  .searchHeader {
+    padding: 0.9rem 1rem;
+  }
+  .searchBody {
+    padding: 0.85rem 1rem;
+  }
+  .aiForm {
+    padding: 0.85rem 1rem 1rem;
+  }
+}
+
+
+.searchModeLabel {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ifm-color-primary);
+  margin: 0 0 0.6rem;
+  display: block;
+}

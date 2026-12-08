@@ -1,4 +1,4 @@
-import SocialLinks from '@site/src/components/SocialLinks';
+import SocialLinks from "../components/SocialLinks";
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import styles from './index.module.css';

@@ -45,7 +45,10 @@ function getConfig() {
     const rateLimitWindowMs = parseInt(process.env.RATE_LIMIT_WINDOW_MS || "900000", 10);
     const rateLimitMaxRequests = parseInt(process.env.RATE_LIMIT_MAX_REQUESTS || "60", 10);
     const maxResponseSizeBytes = parseInt(process.env.MAX_RESPONSE_SIZE_BYTES || "52428800", 10);
-    const allowOrigins = process.env.ALLOW_ORIGINS || "*";
+    const allowOrigins = (process.env.ALLOW_ORIGINS || "*")
+        .split(",")
+        .map((origin) => origin.trim().replace(/\/$/, ""))
+        .filter((origin) => origin.length > 0);
     return {
         port,
         geminiBaseUrl,

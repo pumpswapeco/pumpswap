@@ -65,7 +65,7 @@ Sale details including date, eligibility, pricing, and distribution will be anno
 
 ## Phase 4: Hybrid Exchange
 
-**Target: Q2 2027**
+**Target: Q3-Q4 2027**
 
 Pumpswap's long-term vision is a hybrid cryptocurrency exchange that merges CEX speed with DEX transparency.
 
@@ -94,6 +94,6 @@ Specific integrations and reward programs will be documented as they are confirm
 ## Follow Official Updates
 
 - [Pumpswap website](https://liquidpump.app)
-- [Pumpswap GitHub repository](https://github.com/pumpswapeco/pumpswap)
+- [GitHub repository](https://github.com/pumpswapeco/pumpswap)
 - [Pumpswap project documentation](https://doc.pumpswap.biz)
 
