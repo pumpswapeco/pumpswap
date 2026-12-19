@@ -1,9 +1,10 @@
 # Pumpswap — No-Code Solana Staking Infrastructure
 
-[![Solana](https://shields.io)](https://liquidpump.app)
-[![Anchor](https://shields.io)](https://anchor-lang.com)
-[![Token-2022](https://shields.io)](https://solana.com)
-[![Docs](https://shields.io)](https://pumpswap.biz)
+[![Solana](https://img.shields.io/badge/Solana-Devnet%20Live-14F195?style=flat-square&logo=solana&logoColor=black)](https://liquidpump.app)
+[![Anchor](https://img.shields.io/badge/Framework-Anchor-blue?style=flat-square)](https://www.anchor-lang.com)
+[![Token-2022](https://img.shields.io/badge/Token%20Standard-SPL%20%26%20Token--2022-purple?style=flat-square)](https://solana.com)
+[![Docs](https://img.shields.io/badge/Documentation-doc.pumpswap.biz-orange?style=flat-square)](https://doc.pumpswap.biz)
+
 
 
 **Pumpswap** is a non-custodial, no-code staking infrastructure protocol on Solana. It enables token founders, NFT communities, and DeFi projects to deploy, configure, and manage custom staking pools and white-label portals without writing smart contracts from scratch.
