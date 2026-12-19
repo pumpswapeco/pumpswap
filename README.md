@@ -81,7 +81,8 @@
 ### Installation & Test Execution
 ```bash
 # 1. Clone the repository
-git clone https://github.com
+git clone https://github.com/pumpswapeco/pumpswap.git
+
 
 cd pumpswap
 
@@ -113,4 +114,4 @@ anchor test
 
 ## 🤝 Contributing
 
-We welcome feedback, bug reports, and pull requests from Solana developers! Check out the [Issues](https://github.com) tab for open tasks or join our community on [X](https://x.com/pumpswaps).
+We welcome feedback, bug reports, and pull requests from Solana developers! Check out the [Issues](https://github.com/pumpswapeco/pumpswap/issues) tab for open tasks or join our community on [X](https://x.com/pumpswaps).
