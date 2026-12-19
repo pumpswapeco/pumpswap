@@ -1,9 +1,10 @@
 # Pumpswap — No-Code Solana Staking Infrastructure
 
 [![Solana](https://shields.io)](https://liquidpump.app)
-[![Anchor](https://shields.io)](https://www.anchor-lang.com)
+[![Anchor](https://shields.io)](https://anchor-lang.com)
 [![Token-2022](https://shields.io)](https://solana.com)
 [![Docs](https://shields.io)](https://pumpswap.biz)
+
 
 **Pumpswap** is a non-custodial, no-code staking infrastructure protocol on Solana. It enables token founders, NFT communities, and DeFi projects to deploy, configure, and manage custom staking pools and white-label portals without writing smart contracts from scratch.
 
@@ -80,6 +81,7 @@
 ```bash
 # 1. Clone the repository
 git clone https://github.com
+
 cd pumpswap
 
 # 2. Install workspace dependencies
